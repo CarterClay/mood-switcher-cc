@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(0deg, #7b0101, #000000, #3e0101, rgb(255, 255, 255), #a01414);
+    color: white;
+}
+
+.card {
+    text-align: center;
+    padding: 40px;
+    border-radius: 25px;
+    background: rgba(225, 225, 225, 0.15);
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #000000;
+    color: white;
+    cursor: crosshair;
+}
